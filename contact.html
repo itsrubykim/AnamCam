@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | The Anam Cam Ranh</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="banner">
+        <h1>The Anam Cam Ranh</h1>
+        <p>A beautiful summer escape in Vietnam</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="stay.html">Rooms &amp; Villas</a>
+        <details class="dropdown">
+            <summary>Explore ▾</summary>
+            <section class="dropdown-menu">
+                <a href="experiences.html">Activities</a>
+                <a href="dining.html">Dining</a>
+            </section>
+        </details>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Contact Us</h2>
+            <p>Use this sample form to plan your vacation. It is a class project
+                and does not send information or make reservations.</p>
+
+            <form id="contact-form">
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="first-name">First Name *</label>
+                    <input type="text" id="first-name" name="first-name" required>
+
+                    <label for="last-name">Last Name *</label>
+                    <input type="text" id="last-name" name="last-name" required>
+
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+
+                    <label for="country">Country *</label>
+                    <input type="text" id="country" name="country" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Vacation Details</legend>
+
+                    <label for="arrival">Arrival Date *</label>
+                    <input type="date" id="arrival" name="arrival" required>
+
+                    <label for="departure">Departure Date *</label>
+                    <input type="date" id="departure" name="departure" required>
+
+                    <label for="guests">Number of Guests *</label>
+                    <input type="number" id="guests" name="guests" min="1" max="12" required>
+
+                    <label for="room">Room Preference *</label>
+                    <select id="room" name="room" required>
+                        <option value="">Choose a room</option>
+                        <option>Deluxe Room</option>
+                        <option>Garden View Villa</option>
+                        <option>Ocean View Pool Villa</option>
+                        <option>Not sure yet</option>
+                    </select>
+
+                    <label for="topic">Reason for Contact *</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">Choose a topic</option>
+                        <option>Room information</option>
+                        <option>Dining</option>
+                        <option>Activities</option>
+                        <option>Other question</option>
+                    </select>
+
+                    <label for="message">Questions or Special Requests *</label>
+                    <textarea id="message" name="message" rows="5" minlength="10" required></textarea>
+                </fieldset>
+
+                <label class="checkbox">
+                    <input type="checkbox" name="demo" required>
+                    I understand this is a student project.
+                </label>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Clear</button>
+                <p id="result" role="status"></p>
+            </form>
+        </section>
+
+        <aside>
+            <h2>Resort Information</h2>
+            <address>Long Beach, Northern Peninsula Cam Ranh, Khánh Hòa, Vietnam</address>
+            <p>For actual reservations, visit the
+                <a href="https://theanam.com/contact/" target="_blank" rel="noopener">official resort contact page</a>.
+            </p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ruby Ho. College web design project.</p>
+        <p>Unofficial website, not affiliated with The Anam.</p>
+        <a href="credits.html">Photo Credits &amp; Sources</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

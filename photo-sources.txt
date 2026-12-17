@@ -1,0 +1,17 @@
+Photographs are sourced from the official Anam Cam Ranh resort website. All photo rights remain with the respective rights holders. For coursework/reference only. Permission may be necessary for public redistribution.
+
+images/hero.jpg — https://theanam.com/wp-content/uploads/2024/10/hero_6Z3A6354.jpg
+images/overview.jpg — https://theanam.com/wp-content/uploads/2024/10/the-anam-1.jpg
+images/suite.jpg — https://theanam.com/wp-content/uploads/2024/10/00K-TheAnamCamRanh-DeluxeRoom-King.jpg
+images/garden.jpg — https://theanam.com/wp-content/uploads/2024/10/00K-TheAnamCamRanh-GardenViewVilla-King2.jpg
+images/villa.jpg — https://theanam.com/wp-content/uploads/2024/10/00K-TheAnamCamRanh-OceanViewPoolVilla05.jpg
+images/dining.jpg — https://theanam.com/wp-content/uploads/2024/10/Feast.jpg
+images/adventure.jpg — https://theanam.com/wp-content/uploads/2024/10/BeachsideActivities-06TheAnam-Watersports.jpg
+images/pool.jpg — https://theanam.com/wp-content/uploads/2024/10/Anam61.jpg
+images/farm.jpg — https://theanam.com/wp-content/uploads/2024/10/TheAnamFarmExperience.jpg
+images/cinema.jpg — https://theanam.com/wp-content/uploads/2024/10/18-The-Anam-3D-Cinema.jpg
+
+images/beach-club.jpg — https://theanam.com/wp-content/uploads/2024/10/15TheAnam-BeachClub.jpg
+images/indochine.jpg — https://theanam.com/wp-content/uploads/2024/10/08TheAnam-TheIndochineRestaurantI.jpg
+images/saigon.jpg — https://theanam.com/wp-content/uploads/2024/10/33TheAnam-SaigonBar.jpg
+images/spa.jpg — https://theanam.com/wp-content/uploads/2024/10/spa1.jpg
